@@ -8,7 +8,7 @@ A [Homebrew](https://brew.sh) tap for [Stickback](https://github.com/psyduckbuil
 brew install --cask psyduckbuilds/stickback/stickback
 ```
 
-Homebrew clears the “unidentified developer” quarantine flag during install, so the app opens without the usual Gatekeeper warning.
+Early builds aren't signed by Apple yet, so your Mac may show a warning the first time you open Stickback. If it does, go to **System Settings › Privacy & Security** and click **Open Anyway**.
 
 ## Update
 
