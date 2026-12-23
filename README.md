@@ -8,7 +8,17 @@ A [Homebrew](https://brew.sh) tap for [Stickback](https://github.com/psyduckbuil
 brew install --cask psyduckbuilds/stickback/stickback
 ```
 
-Early builds aren't signed by Apple yet, so your Mac may show a warning the first time you open Stickback. If it does, go to **System Settings › Privacy & Security** and click **Open Anyway**.
+Homebrew may ask whether you trust this cask. Type `y` to continue.
+
+## First time you open it
+
+Stickback isn't signed with a paid Apple developer account, so the first time you open it your Mac says **“Stickback” Not Opened** and that Apple could not verify it. This happens whether you use Homebrew or the disk image.
+
+1. Click **Done**. Don't click **Move to Bin** (or **Move to Trash**), which deletes the app.
+2. Open **System Settings › Privacy & Security** and scroll down to **Security**.
+3. Next to the message about Stickback, click **Open Anyway**, then confirm.
+
+You do this once. You may see it again after an update. If you'd rather not, you can read the code and [build it yourself](https://github.com/psyduckbuilds/stickback#build-it-yourself).
 
 ## Update
 
