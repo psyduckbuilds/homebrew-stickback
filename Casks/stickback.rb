@@ -11,5 +11,13 @@ cask "stickback" do
 
   app "Stickback.app"
 
+  # Stickback isn't notarized (no paid Apple developer account), so macOS would
+  # block the first open with "Apple could not verify". Clear the quarantine flag
+  # the download picked up so the app opens straight away after install/upgrade.
+  postflight do
+    system_command "/usr/bin/xattr",
+                   args: ["-dr", "com.apple.quarantine", "#{appdir}/Stickback.app"]
+  end
+
   zap trash: "~/Library/Containers/in.anandcodes.stickback"
 end
