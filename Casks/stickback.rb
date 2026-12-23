@@ -1,6 +1,6 @@
 cask "stickback" do
-  version "0.1.2"
-  sha256 "41605c6407cb413e7081419fb35c9d6011bb4a1cfecd6f7500bf1291f1e4686c"
+  version "0.1.3"
+  sha256 "cdfab82d7e96bac3afcce9b2f1d99e2e832bef3e218e5b986da3200130ec9c96"
 
   url "https://github.com/psyduckbuilds/stickback/releases/download/v#{version}/Stickback-#{version}.dmg"
   name "Stickback"
