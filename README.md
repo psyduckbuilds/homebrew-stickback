@@ -1,11 +1,11 @@
 # Stickback tap
 
-A [Homebrew](https://brew.sh) tap for [Stickback](https://github.com/AnandRoy01/stickback) — Mac sticky notes that come back until you deal with them.
+A [Homebrew](https://brew.sh) tap for [Stickback](https://github.com/psyduckbuilds/stickback) — Mac sticky notes that come back until you deal with them.
 
 ## Install
 
 ```sh
-brew install --cask AnandRoy01/stickback/stickback
+brew install --cask psyduckbuilds/stickback/stickback
 ```
 
 Homebrew clears the “unidentified developer” quarantine flag during install, so the app opens without the usual Gatekeeper warning.
